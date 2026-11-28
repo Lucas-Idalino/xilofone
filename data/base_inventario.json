@@ -1,0 +1,24 @@
+[
+    {
+        "id": 170958,
+        "nome": "SRV-TESTE",
+        "responsavel": "maria",
+        "localizacao": "Datacenter",
+        "setor_codigo": 1,
+        "tipo": "Servidor",
+        "tipo_codigo": 2,
+        "fator_exposicao": 1.5,
+        "dependencias": [],
+        "vulnerabilidades": [
+            {
+                "descricao": "senha fraca",
+                "categoria": "auth",
+                "severidade": "Crítica",
+                "severidade_codigo": 4,
+                "status": "Aberta",
+                "status_codigo": 1,
+                "cvss": 9.8
+            }
+        ]
+    }
+]

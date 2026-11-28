@@ -4,7 +4,7 @@ from app import AppInventario
 
 
 def main():
-    persistencia = PersistenciaJSON("base_inventario.json")
+    persistencia = PersistenciaJSON("data/base_inventario.json")
     inventario = Inventario(persistencia)
     app = AppInventario(inventario)
     app.executar()
@@ -12,3 +12,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+

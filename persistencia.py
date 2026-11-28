@@ -9,13 +9,14 @@ class PersistenciaJSON:
 
     def carregar(self):
         if not os.path.exists(self.caminho):
-            return {}
+            return []
         try:
             with open(self.caminho, "r", encoding="utf-8") as f:
                 return json.load(f)
         except Exception:
-            return {}
+            return []
 
     def salvar(self, dados):
+        os.makedirs(os.path.dirname(self.caminho) or ".", exist_ok=True)
         with open(self.caminho, "w", encoding="utf-8") as f:
             json.dump(dados, f, indent=4, ensure_ascii=False)

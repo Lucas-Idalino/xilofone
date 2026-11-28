@@ -1,0 +1,16 @@
+services:
+  trab02_2026_2_12621cbs210:
+    build: .
+    image: trab02_2026_2_12621cbs210:1.0.0
+    container_name: trab02_2026_2_12621cbs210
+    ports:
+      - "2210:8000"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
